@@ -1,0 +1,28 @@
+# MATLAB / Simulink artifacts & autosaves
+*.asv
+*.m~
+*.mlapp~
+*.slx.autosave
+*.mdl.autosave
+*.mat
+*.fig
+*.mex*
+*.p
+*.prj
+slprj/
+codegen/
+
+# GNU Octave artifacts
+octave-workspace
+octave-core
+
+# Coursera submission credentials
+token.mat
+
+# macOS / OS / Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
